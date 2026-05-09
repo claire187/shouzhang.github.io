@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>教师端｜作品汇总</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="page-header">
+      <p class="eyebrow">教师端</p>
+      <div class="title-row">
+        <div>
+          <h1>学生作品汇总</h1>
+          <p class="panel-intro">实时接收学生提交，点击即可打开对应作品查看页。</p>
+        </div>
+        <div class="teacher-actions">
+          <button id="refreshButton" class="primary-btn" type="button">刷新列表</button>
+        </div>
+      </div>
+      <div class="teacher-hint">
+        <span>学生端端口：8001</span>
+        <span>教师端端口：8002</span>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="control-group">
+        <div class="group-title-row">
+          <h2>提交记录</h2>
+          <span id="countBadge" class="teacher-badge">0</span>
+        </div>
+        <p id="teacherStatus" class="group-tip">等待学生提交…</p>
+        <div id="submissionsList" class="teacher-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./teacher.js"></script>
+</body>
+</html>

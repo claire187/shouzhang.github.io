@@ -1,0 +1,19 @@
+[
+  {
+    "id": "1778192681306-a49214",
+    "group_name": "测试组",
+    "created_at": "2026-05-07T22:24:41.306832+00:00",
+    "settings": {
+      "temperature": 10,
+      "saturation": 120,
+      "brightness": 105,
+      "weatherIntensity": 55,
+      "volume": 65,
+      "environments": [
+        "wind",
+        "snow",
+        "cloud"
+      ]
+    }
+  }
+]
